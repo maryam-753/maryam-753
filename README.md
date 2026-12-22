@@ -1,16 +1,16 @@
-## Hi there 👋
+# Hi, I'm Maryam Munir
+ECE undergraduate focused on **VLSI Physical Design**.
 
-<!--
-**maryam-753/maryam-753** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## What I'm working on
+- RTL-to-GDSII flow with open-source tools (Yosys, OpenROAD, OpenSTA, KLayout)
+- Static timing analysis, clock tree synthesis, and IR-drop studies
 
-Here are some ideas to get you started:
+## Projects
+- [verilog-basics](https://github.com): 8 self-checking Verilog modules with GitHub Actions CI
+- `parameterized-fifo-rtl` *(coming Jan 2027)*: Synchronous & Asynchronous FIFOs with Yosys synthesis and OpenROAD PPA sweeps
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Skills
+Verilog, SystemVerilog, Tcl, Python, Linux, Git
+
+## Contact
+- Email: maryam.munir753@gmail.com
